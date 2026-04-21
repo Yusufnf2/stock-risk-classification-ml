@@ -109,6 +109,7 @@ Berbeda dengan pendekatan umum, tuning dilakukan menggunakan:
 * Confusion Matrix
 * Feature Importance (Random Forest)
 * Learning Curve (Train vs Test)
+
 ![Visualisasi](images/cm.png)
 ![Visualisasi](images/feature_importance.png)
 ![Visualisasi](images/learning_curve.png)
